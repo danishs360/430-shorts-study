@@ -1,0 +1,431 @@
+video_url,channel_number,niche,group,in_script_sample,topic_category,topic_famous_subject,topic_everyday_subject,topic_audience_breadth,topic_broken_rule_premise,topic_curiosity_gap,topic_extreme_stakes,topic_emotion,topic_viewer_in_it,topic_concrete_image,script_format,script_opener_type,script_intro_before_point,script_opener_has_you,script_mid_turn,script_ending_type,script_ending_has_cta,script_beats,script_specificity,script_tone
+https://www.youtube.com/shorts/lBccQnSDIrI,1,Facts,hit,yes,historical_event,True,False,4,False,True,False,curiosity,False,3,list,list_promise,False,True,True,abrupt,False,10,4,matter_of_fact
+https://www.youtube.com/shorts/GwpzhrcTeZs,1,Facts,hit,yes,famous_person,True,False,4,False,True,False,curiosity,False,2,list,list_promise,False,True,True,summary,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/LXH0p2e1-hk,1,Facts,hit,yes,famous_person,True,False,4,False,True,False,curiosity,True,3,list,list_promise,False,True,True,cliffhanger,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/leZTxguynEA,1,Facts,hit,yes,famous_person,True,False,4,False,True,False,curiosity,False,2,list,list_promise,False,True,True,twist_or_punchline,False,10,4,matter_of_fact
+https://www.youtube.com/shorts/WmKcI4Gjjrc,1,Facts,hit,yes,other,False,False,1,False,True,False,curiosity,False,3,list,list_promise,False,True,True,call_to_action,True,8,4,funny
+https://www.youtube.com/shorts/XFJnYK37mF4,1,Facts,flop,yes,historical_event,True,False,4,False,True,True,fear,False,4,list,list_promise,False,False,True,abrupt,False,10,4,dramatic
+https://www.youtube.com/shorts/IEHDNyLEDdo,1,Facts,flop,yes,war_military,False,False,3,True,True,True,curiosity,False,4,story,question,False,False,True,summary,False,7,4,dramatic
+https://www.youtube.com/shorts/bNBQ-4Qzlqg,1,Facts,flop,yes,famous_person,True,False,4,False,True,False,curiosity,False,3,list,bold_claim,False,False,True,abrupt,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/y7qEbhey8Ac,1,Facts,flop,yes,famous_person,True,False,2,False,True,False,curiosity,False,4,list,list_promise,False,True,True,abrupt,False,8,4,matter_of_fact
+https://www.youtube.com/shorts/TUmC5-w57lA,1,Facts,flop,yes,historical_event,False,False,3,True,True,True,curiosity,False,3,list,list_promise,False,True,True,abrupt,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/5Q9tiox6n1M,2,Facts,hit,yes,animals,False,True,5,False,True,False,curiosity,False,3,dialogue,scene_or_pov,False,False,True,twist_or_punchline,False,5,2,funny
+https://www.youtube.com/shorts/MT02otAtUUY,2,Facts,hit,yes,historical_event,False,False,3,False,True,True,curiosity,False,3,dialogue,other,False,False,True,abrupt,False,6,3,dramatic
+https://www.youtube.com/shorts/SjG1BXy5u8A,2,Facts,hit,yes,food,False,True,4,True,True,False,humor,False,3,dialogue,question,False,False,True,twist_or_punchline,False,5,2,eerie
+https://www.youtube.com/shorts/ujMhDyMEPIY,2,Facts,hit,yes,animals,False,False,3,True,True,False,curiosity,False,4,dialogue,question,False,True,True,abrupt,False,6,4,funny
+https://www.youtube.com/shorts/hBoEFBsNPSI,2,Facts,hit,yes,animals,False,False,3,True,True,False,humor,False,4,dialogue,question,False,False,True,twist_or_punchline,False,7,4,funny
+https://www.youtube.com/shorts/JEd-tcvHtrA,2,Facts,flop,yes,animals,False,False,4,True,True,False,curiosity,False,3,list,bold_claim,False,True,True,abrupt,False,7,4,dramatic
+https://www.youtube.com/shorts/jLWfp37RFlQ,2,Facts,flop,yes,animals,False,False,3,True,True,False,humor,True,4,dialogue,greeting_or_intro,True,False,True,twist_or_punchline,False,5,4,funny
+https://www.youtube.com/shorts/PMskPKO1yeA,2,Facts,flop,yes,war_military,False,False,3,True,True,True,curiosity,True,3,explainer,question,False,True,True,abrupt,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/C8hgv0opB2Q,2,Facts,flop,yes,space_science,False,True,4,True,True,False,disgust,True,4,explainer,question,False,True,True,loop_back,False,4,4,matter_of_fact
+https://www.youtube.com/shorts/HG2Scf5c654,2,Facts,flop,yes,school_work,False,False,2,False,True,False,curiosity,False,2,dialogue,question,False,False,True,cliffhanger,False,6,3,funny
+https://www.youtube.com/shorts/BmNSUb8HxCA,3,Facts,hit,yes,historical_event,True,False,3,False,True,False,curiosity,False,3,story,shock_fact,False,False,True,summary,False,9,5,matter_of_fact
+https://www.youtube.com/shorts/PPe8yNfztYc,3,Facts,hit,yes,food,False,True,4,False,True,False,curiosity,True,3,explainer,question,False,True,True,summary,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/b4LUewGSPJQ,3,Facts,hit,yes,everyday_life,True,False,3,False,True,False,curiosity,False,4,explainer,question,False,False,True,abrupt,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/oGrW_SVy-UI,3,Facts,hit,yes,historical_event,True,False,3,False,True,False,curiosity,False,4,explainer,question,False,True,True,summary,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/DOYcuJz1DJ4,3,Facts,hit,yes,historical_event,True,False,4,False,True,True,curiosity,False,3,story,question,False,True,True,twist_or_punchline,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/Mi543mIs5Ks,3,Facts,flop,yes,everyday_life,False,False,3,True,True,False,curiosity,False,3,explainer,shock_fact,False,False,True,summary,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/NCkQ9WDCftM,3,Facts,flop,yes,technology_vehicles,True,True,4,True,True,False,curiosity,False,4,explainer,shock_fact,False,False,True,abrupt,False,6,5,matter_of_fact
+https://www.youtube.com/shorts/_t8ujQL3xnY,3,Facts,flop,yes,historical_event,True,False,3,False,True,False,curiosity,False,3,explainer,shock_fact,False,False,True,summary,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/iaeYlPNeZio,3,Facts,flop,yes,nature_disasters,True,False,4,False,True,True,fear,False,4,explainer,shock_fact,False,False,True,loop_back,False,6,5,matter_of_fact
+https://www.youtube.com/shorts/DvCNYoBDUhM,3,Facts,flop,yes,historical_event,True,False,4,False,True,False,curiosity,False,2,explainer,question,False,False,True,cliffhanger,False,12,5,matter_of_fact
+https://www.youtube.com/shorts/xOu5eCOCZo8,4,Facts,hit,yes,famous_person,True,False,3,False,True,False,curiosity,True,2,list,list_promise,False,True,False,abrupt,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/6wMc05IPsLs,4,Facts,hit,yes,games_fiction,True,False,4,False,True,False,curiosity,False,3,explainer,question,False,False,True,summary,False,4,4,matter_of_fact
+https://www.youtube.com/shorts/we3AE-9S1y4,4,Facts,hit,yes,famous_person,True,False,3,False,True,False,curiosity,True,3,list,list_promise,False,True,False,twist_or_punchline,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/GiJcw8Moi9k,4,Facts,hit,yes,famous_person,True,False,3,False,True,False,curiosity,True,3,list,list_promise,False,True,False,abrupt,False,10,4,matter_of_fact
+https://www.youtube.com/shorts/GEfATg4Dbf8,4,Facts,hit,yes,famous_person,True,False,3,False,True,False,curiosity,True,3,list,list_promise,False,True,False,abrupt,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/ZZmdzgq-b_8,4,Facts,flop,yes,money,True,False,3,False,True,False,curiosity,False,2,explainer,question,False,False,True,abrupt,False,5,3,matter_of_fact
+https://www.youtube.com/shorts/wGj0cllSlOU,4,Facts,flop,yes,historical_event,True,False,4,False,True,False,curiosity,False,3,list,list_promise,False,True,False,abrupt,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/3TW8SF3Qvw0,4,Facts,flop,yes,historical_event,True,False,4,False,True,False,curiosity,False,4,story,question,False,False,True,summary,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/D_wHt3icIk4,4,Facts,flop,yes,human_body_health,False,False,3,True,True,False,curiosity,False,2,explainer,question,True,False,False,summary,False,5,2,matter_of_fact
+https://www.youtube.com/shorts/m7jysjfZC4g,4,Facts,flop,yes,war_military,True,False,3,False,True,False,curiosity,False,3,explainer,question,False,False,True,summary,False,4,4,matter_of_fact
+https://www.youtube.com/shorts/7Gf9_4lSsZ8,5,Facts,hit,yes,famous_person,True,False,3,False,True,False,curiosity,True,3,list,list_promise,False,True,True,abrupt,False,10,4,funny
+https://www.youtube.com/shorts/xqx0YcW0_pI,5,Facts,hit,yes,famous_person,True,False,4,False,True,False,curiosity,False,3,list,list_promise,False,True,False,abrupt,False,8,4,matter_of_fact
+https://www.youtube.com/shorts/m2r9uQz7K8Y,5,Facts,hit,yes,famous_person,True,False,4,False,True,False,curiosity,False,2,list,list_promise,False,True,False,abrupt,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/BfjzF2T97mY,5,Facts,hit,yes,famous_person,True,False,4,False,True,False,curiosity,False,2,list,list_promise,False,True,True,cliffhanger,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/ugsoo3xyaA4,5,Facts,hit,yes,famous_person,True,False,3,False,True,False,curiosity,False,3,list,list_promise,False,True,True,abrupt,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/ckej543NMgs,5,Facts,flop,yes,famous_person,True,False,4,False,True,False,curiosity,True,3,list,list_promise,False,True,True,abrupt,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/q5AyXhQovd0,5,Facts,flop,yes,famous_person,True,False,3,False,True,False,curiosity,False,2,list,list_promise,False,True,True,abrupt,False,8,4,matter_of_fact
+https://www.youtube.com/shorts/T2SDslQXnOs,5,Facts,flop,yes,famous_person,True,False,4,False,True,False,curiosity,False,3,list,list_promise,False,True,False,abrupt,False,6,4,matter_of_fact
+https://www.youtube.com/shorts/1PLl5SnkW9E,5,Facts,flop,yes,historical_event,False,False,4,False,True,True,fear,False,4,list,bold_claim,False,True,True,abrupt,False,6,4,eerie
+https://www.youtube.com/shorts/8go6RrXtiyY,5,Facts,flop,yes,famous_person,True,False,3,False,True,False,curiosity,False,2,list,list_promise,False,True,True,abrupt,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/DMQ-zAFH_CM,6,Facts,hit,no,historical_event,False,False,3,False,True,False,curiosity,False,4,explainer,question,False,False,True,call_to_action,True,6,5,dramatic
+https://www.youtube.com/shorts/4o3VqEsrxpE,6,Facts,hit,no,other,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/M77eaSEV0Mw,6,Facts,hit,no,other,False,True,3,False,True,False,curiosity,False,3,list,list_promise,False,False,False,question_to_viewer,True,5,4,matter_of_fact
+https://www.youtube.com/shorts/OE56sHt8QN4,6,Facts,hit,no,everyday_life,False,True,3,False,True,True,curiosity,False,3,list,list_promise,False,False,True,abrupt,False,14,5,eerie
+https://www.youtube.com/shorts/rdVfm9ZucSk,6,Facts,hit,no,other,False,False,3,False,True,False,curiosity,False,2,list,other,False,False,False,abrupt,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/NDZhhNUCliQ,6,Facts,flop,no,everyday_life,False,True,3,False,True,False,curiosity,True,3,explainer,question,True,True,True,summary,True,5,4,dramatic
+https://www.youtube.com/shorts/6ozcI9oIcrw,6,Facts,flop,no,games_fiction,False,False,2,False,True,False,humor,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/Pdt6lLVsFQ0,6,Facts,flop,no,historical_event,True,False,4,False,True,True,fear,True,4,story,scene_or_pov,False,True,True,twist_or_punchline,False,6,4,dramatic
+https://www.youtube.com/shorts/lN8OHLbfrx4,6,Facts,flop,no,food,False,True,4,True,True,False,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/j66B03cdtjc,6,Facts,flop,no,historical_event,False,False,4,False,True,True,fear,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/m4fN1Zuxxh8,7,Facts,hit,yes,food,False,True,4,False,True,False,curiosity,True,2,explainer,bold_claim,False,False,False,abrupt,False,1,1,matter_of_fact
+https://www.youtube.com/shorts/w_NKEC4pnwA,7,Facts,hit,yes,food,False,True,4,False,True,False,disgust,True,3,other,other,False,False,False,loop_back,False,1,1,dramatic
+https://www.youtube.com/shorts/J0K8zyfLVKI,7,Facts,hit,yes,supernatural_horror,True,False,4,True,True,True,curiosity,False,4,explainer,bold_claim,False,False,False,abrupt,False,5,2,matter_of_fact
+https://www.youtube.com/shorts/XPNZccyyS0c,7,Facts,hit,yes,animals,False,False,3,False,True,False,curiosity,False,3,list,question,False,False,False,abrupt,False,4,5,matter_of_fact
+https://www.youtube.com/shorts/UoKVjdE7BbQ,7,Facts,hit,yes,famous_person,True,False,4,False,True,True,curiosity,False,4,list,list_promise,False,False,False,call_to_action,True,4,3,matter_of_fact
+https://www.youtube.com/shorts/_Sl7-UdocKQ,7,Facts,flop,no,famous_person,True,False,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/4m3ot_1DO-A,7,Facts,flop,yes,animals,False,False,3,False,True,True,fear,False,4,list,list_promise,False,False,False,abrupt,False,4,5,matter_of_fact
+https://www.youtube.com/shorts/rL2ngk3EIZE,7,Facts,flop,yes,other,False,False,4,True,True,False,curiosity,True,3,list,list_promise,False,False,False,loop_back,False,6,2,matter_of_fact
+https://www.youtube.com/shorts/28eMoAe0aWM,7,Facts,flop,yes,school_work,False,True,4,True,True,False,curiosity,True,3,list,list_promise,False,False,False,abrupt,False,6,2,matter_of_fact
+https://www.youtube.com/shorts/_-PI-fIZUzI,7,Facts,flop,yes,human_body_health,False,True,4,False,True,False,curiosity,True,2,list,question,False,True,False,loop_back,False,3,1,eerie
+https://www.youtube.com/shorts/itNHQEbnNTg,8,Facts,hit,yes,games_fiction,True,False,4,False,True,False,curiosity,False,3,list,question,False,False,False,twist_or_punchline,False,8,5,matter_of_fact
+https://www.youtube.com/shorts/WMnP_Bn5hMA,8,Facts,hit,yes,games_fiction,True,False,4,False,True,False,curiosity,False,3,list,list_promise,False,False,False,question_to_viewer,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/xuDA8J8MSmk,8,Facts,hit,yes,games_fiction,True,False,4,False,True,False,curiosity,False,3,list,shock_fact,False,False,False,question_to_viewer,False,6,4,matter_of_fact
+https://www.youtube.com/shorts/50UnvQJEDU8,8,Facts,hit,yes,games_fiction,True,False,3,False,True,False,curiosity,False,2,list,shock_fact,False,False,False,abrupt,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/fVeC29sRPoY,8,Facts,hit,yes,games_fiction,True,False,4,False,True,False,curiosity,True,2,list,bold_claim,True,True,False,abrupt,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/tv32CvdzDTs,8,Facts,flop,yes,games_fiction,True,False,3,False,True,False,curiosity,True,3,list,scene_or_pov,False,True,False,question_to_viewer,False,9,3,calm
+https://www.youtube.com/shorts/izdizw_Vn7w,8,Facts,flop,yes,games_fiction,True,False,4,False,True,False,curiosity,True,3,list,bold_claim,False,True,True,call_to_action,False,6,4,funny
+https://www.youtube.com/shorts/7eaugpvIOhM,8,Facts,flop,yes,games_fiction,True,False,4,False,True,False,curiosity,True,3,explainer,question,False,True,True,summary,False,6,4,matter_of_fact
+https://www.youtube.com/shorts/gz8B5RK6oAQ,8,Facts,flop,yes,games_fiction,True,False,4,False,True,False,curiosity,False,3,list,list_promise,False,True,True,summary,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/g4tn4eh4eVs,8,Facts,flop,yes,games_fiction,True,False,4,False,True,False,curiosity,False,3,list,bold_claim,False,False,False,abrupt,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/IgFzYzg7ZLE,9,Facts,hit,yes,animals,False,True,4,False,True,False,curiosity,True,3,explainer,question,False,True,True,loop_back,False,5,3,eerie
+https://www.youtube.com/shorts/_ov_45lRBwA,9,Facts,hit,yes,space_science,False,False,4,False,True,False,curiosity,False,3,explainer,shock_fact,False,False,True,cliffhanger,False,6,4,dramatic
+https://www.youtube.com/shorts/vZkDmZqAXlk,9,Facts,hit,yes,space_science,False,False,4,True,True,False,curiosity,True,2,explainer,question,False,False,True,twist_or_punchline,False,5,3,eerie
+https://www.youtube.com/shorts/cMrbrF71o9s,9,Facts,hit,yes,human_body_health,False,True,5,False,True,False,curiosity,True,3,explainer,shock_fact,False,True,True,loop_back,False,5,3,matter_of_fact
+https://www.youtube.com/shorts/8yMP98qJJr4,9,Facts,hit,yes,space_science,False,False,4,False,True,True,awe,False,3,explainer,question,False,True,True,twist_or_punchline,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/Hhjyo_hVyw4,9,Facts,flop,yes,space_science,False,False,4,False,True,False,curiosity,False,3,explainer,question,False,True,False,abrupt,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/SfgkAbNmiWA,9,Facts,flop,yes,space_science,False,False,4,True,True,False,curiosity,False,4,explainer,question,False,False,True,call_to_action,True,6,3,eerie
+https://www.youtube.com/shorts/LhT024p44zg,9,Facts,flop,yes,space_science,False,False,3,False,True,False,curiosity,False,3,explainer,question,False,True,True,abrupt,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/kvh3qolZuXk,9,Facts,flop,yes,space_science,False,False,4,True,True,False,curiosity,False,4,story,question,False,True,True,cliffhanger,False,5,4,eerie
+https://www.youtube.com/shorts/KPR9Uq18DFs,9,Facts,flop,yes,space_science,False,False,3,True,True,True,awe,False,4,explainer,question,False,True,True,summary,False,6,4,matter_of_fact
+https://www.youtube.com/shorts/VQ0HfMuhEbQ,10,Facts,hit,no,other,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/sMK5kGFoYyc,10,Facts,hit,no,technology_vehicles,False,False,4,True,True,False,curiosity,False,4,explainer,shock_fact,False,False,True,call_to_action,True,7,4,dramatic
+https://www.youtube.com/shorts/oBUjs68hTps,10,Facts,hit,no,technology_vehicles,False,True,4,True,True,False,curiosity,False,4,explainer,shock_fact,False,False,True,question_to_viewer,True,7,5,matter_of_fact
+https://www.youtube.com/shorts/HsOKMRfX7wc,10,Facts,hit,no,human_body_health,False,False,5,False,True,True,awe,False,3,explainer,shock_fact,False,False,True,question_to_viewer,True,7,4,dramatic
+https://www.youtube.com/shorts/YXP6rjDa-TU,10,Facts,hit,no,space_science,False,False,4,True,True,True,fear,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/2Zfsz7-hftc,10,Facts,flop,no,space_science,False,False,4,True,True,True,awe,False,3,explainer,question,False,False,True,call_to_action,True,6,2,eerie
+https://www.youtube.com/shorts/boeJWrgAfwI,10,Facts,flop,no,technology_vehicles,False,True,4,False,True,False,curiosity,True,2,explainer,bold_claim,False,False,True,loop_back,False,5,3,eerie
+https://www.youtube.com/shorts/ZRD1nzar5j8,10,Facts,flop,no,human_body_health,False,True,3,True,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/UjVBwOxzYYo,10,Facts,flop,no,technology_vehicles,False,True,5,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/Xl0L4liBMZA,10,Facts,flop,no,everyday_life,False,True,4,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/nq3OY9X3KMU,11,History,hit,yes,supernatural_horror,False,False,3,True,True,True,fear,False,5,story,shock_fact,False,False,True,cliffhanger,False,7,4,eerie
+https://www.youtube.com/shorts/T9_hLBJdqq4,11,History,hit,yes,human_body_health,False,True,4,True,True,False,curiosity,False,4,story,shock_fact,False,False,True,twist_or_punchline,False,7,5,eerie
+https://www.youtube.com/shorts/rCnxDss9scA,11,History,hit,yes,crime_danger,False,True,4,False,True,True,fear,False,4,story,bold_claim,False,True,True,cliffhanger,False,8,4,eerie
+https://www.youtube.com/shorts/3sTmTpcu48Y,11,History,hit,yes,supernatural_horror,False,False,3,False,True,True,fear,False,3,story,shock_fact,False,False,True,cliffhanger,False,9,4,eerie
+https://www.youtube.com/shorts/P6rmX5UdNHo,11,History,hit,yes,supernatural_horror,True,False,4,False,True,True,fear,True,4,story,bold_claim,False,True,True,cliffhanger,False,9,3,eerie
+https://www.youtube.com/shorts/0uFA5-DWXZs,11,History,flop,yes,supernatural_horror,False,False,3,True,True,True,fear,False,4,story,bold_claim,False,False,True,twist_or_punchline,False,7,4,eerie
+https://www.youtube.com/shorts/ZZ0015toYbY,11,History,flop,yes,supernatural_horror,False,False,4,False,True,True,fear,False,4,story,shock_fact,False,False,True,cliffhanger,False,9,4,eerie
+https://www.youtube.com/shorts/ktFtnXpRJ0U,11,History,flop,yes,historical_event,False,False,3,False,True,True,fear,False,3,explainer,shock_fact,False,False,True,abrupt,False,7,4,eerie
+https://www.youtube.com/shorts/2Wilt9Va1-s,11,History,flop,yes,supernatural_horror,True,False,4,False,True,False,curiosity,False,4,story,shock_fact,False,False,True,cliffhanger,False,7,4,eerie
+https://www.youtube.com/shorts/U7jgVCBiJLA,11,History,flop,yes,supernatural_horror,False,False,3,True,True,True,fear,False,3,story,shock_fact,False,False,True,twist_or_punchline,False,7,4,eerie
+https://www.youtube.com/shorts/jW3H1gXRRO4,12,History,hit,no,animals,False,False,3,True,True,True,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/_e1kKangUQc,12,History,hit,no,other,False,False,3,False,True,True,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/UWXmxpLRiDM,12,History,hit,no,animals,False,False,4,False,True,True,fear,False,5,,,,,,,,,,
+https://www.youtube.com/shorts/OvnRhoE5rRQ,12,History,hit,no,animals,False,False,3,False,False,False,awe,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/sOjHoqU8KnY,12,History,hit,no,animals,False,False,3,False,True,False,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/epr6pEkRcU0,12,History,flop,no,crime_danger,False,False,3,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/c8qwtQ0De1Q,12,History,flop,no,everyday_life,False,True,4,False,True,True,fear,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/f9Bj8kIXNrc,12,History,flop,no,technology_vehicles,True,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/atvZNesN6vk,12,History,flop,no,human_body_health,False,False,3,False,True,True,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/g50mmSoL5MU,12,History,flop,no,technology_vehicles,False,False,3,True,True,True,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/D3NgVQnvxXI,13,History,hit,no,animals,False,False,3,False,True,True,fear,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/JR1cAiKguR8,13,History,hit,no,technology_vehicles,False,False,4,False,True,True,fear,False,5,,,,,,,,,,
+https://www.youtube.com/shorts/MocoM0gpJOE,13,History,hit,no,animals,False,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/VJfSFEbHGRY,13,History,hit,no,everyday_life,False,True,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/g_AOsEeNsf0,13,History,hit,no,animals,False,False,3,False,True,False,sadness,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/JnBntJQt7kI,13,History,flop,no,money,True,False,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/YJLmOjDY9Bg,13,History,flop,no,historical_event,True,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/HXAe9aVyZ7w,13,History,flop,no,historical_event,False,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/7T2N_Ol5rtU,13,History,flop,no,other,False,False,3,False,True,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/taatwBgZTVs,13,History,flop,no,historical_event,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/0KbivoaNft0,14,History,hit,no,food,False,True,2,True,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/dClWOvRKjhM,14,History,hit,no,famous_person,False,False,2,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/9iMdXkQkQvM,14,History,hit,no,technology_vehicles,False,False,2,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/bkG3rEXrS_k,14,History,hit,no,famous_person,True,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/iFQf2QDQGZ0,14,History,hit,no,famous_person,False,False,2,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/Ej3-SJpBToA,14,History,flop,no,technology_vehicles,False,False,4,False,True,False,fear,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/LHWxNjD6wdY,14,History,flop,no,relationships_family,False,True,2,False,False,False,none,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/T9lHwgfSWng,14,History,flop,no,school_work,False,False,2,False,False,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/Mtzrg_mZ7-M,14,History,flop,no,war_military,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/128YD724ws4,14,History,flop,no,other,False,False,2,False,True,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/Syx-ksjPtDs,15,History,hit,no,famous_person,True,False,4,False,True,False,curiosity,False,4,other,question,True,False,False,abrupt,False,1,1,eerie
+https://www.youtube.com/shorts/F1pOkz58dkM,15,History,hit,no,famous_person,True,False,4,False,True,False,curiosity,False,2,other,other,False,False,False,abrupt,False,1,1,matter_of_fact
+https://www.youtube.com/shorts/1PgjUk1x4pA,15,History,hit,no,famous_person,True,False,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/L4KYpfaudpY,15,History,hit,no,famous_person,True,False,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/oAmm5pCyC6k,15,History,hit,no,everyday_life,False,True,3,True,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/ykobYM8T9dk,15,History,flop,no,historical_event,False,False,2,False,True,False,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/h7VvR-F-ZuQ,15,History,flop,no,famous_person,False,False,2,False,True,False,sadness,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/-Q80fc_T8j4,15,History,flop,no,historical_event,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/lnzxk6GdR0Q,15,History,flop,no,historical_event,False,False,3,False,True,True,fear,False,4,other,other,True,False,False,loop_back,False,1,1,calm
+https://www.youtube.com/shorts/RWoWwCvmsgQ,15,History,flop,no,famous_person,False,False,2,False,True,False,curiosity,False,3,quote_or_speech,other,False,False,False,abrupt,False,3,3,dramatic
+https://www.youtube.com/shorts/RsBOx6cMRJ8,16,History,hit,no,space_science,False,False,3,False,True,True,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/_nyCDrKsvY4,16,History,hit,no,relationships_family,False,False,3,True,True,False,humor,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/VuAcmzADn6U,16,History,hit,yes,everyday_life,False,True,5,False,False,False,humor,True,4,pov_or_what_if,scene_or_pov,False,False,True,abrupt,False,4,2,funny
+https://www.youtube.com/shorts/dRuM7I-ALyY,16,History,hit,yes,food,False,True,4,False,True,True,curiosity,False,4,dialogue,bold_claim,False,True,True,twist_or_punchline,False,5,4,funny
+https://www.youtube.com/shorts/Ap_G5-kirC0,16,History,hit,yes,other,False,True,2,False,True,False,humor,False,2,dialogue,question,False,False,True,abrupt,False,5,3,funny
+https://www.youtube.com/shorts/6SGBrmPLo6I,16,History,flop,yes,human_body_health,False,True,4,False,False,False,humor,False,4,dialogue,scene_or_pov,True,False,True,abrupt,False,4,2,eerie
+https://www.youtube.com/shorts/LmoYmze75yg,16,History,flop,yes,food,False,True,4,False,True,False,humor,False,4,dialogue,scene_or_pov,False,False,False,loop_back,False,3,2,funny
+https://www.youtube.com/shorts/0_R5mm8bwOU,16,History,flop,yes,war_military,True,False,4,False,True,True,curiosity,False,2,story,scene_or_pov,True,False,True,cliffhanger,False,3,3,funny
+https://www.youtube.com/shorts/CBFzTjtWStQ,16,History,flop,yes,food,False,True,3,True,True,False,humor,False,4,dialogue,scene_or_pov,False,False,True,cliffhanger,False,4,2,dramatic
+https://www.youtube.com/shorts/iBGT-9GxOjU,16,History,flop,yes,relationships_family,False,True,4,False,False,False,humor,False,3,dialogue,scene_or_pov,False,False,True,loop_back,False,3,2,eerie
+https://www.youtube.com/shorts/FH12KEAtTts,17,History,hit,yes,war_military,False,False,3,False,True,True,curiosity,False,4,explainer,shock_fact,False,False,False,summary,False,8,5,matter_of_fact
+https://www.youtube.com/shorts/PrbfTUyc658,17,History,hit,yes,historical_event,False,False,3,False,False,False,curiosity,False,3,explainer,shock_fact,False,False,False,summary,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/RROvHpEI9A8,17,History,hit,yes,historical_event,False,False,3,False,True,True,awe,False,4,story,shock_fact,False,False,True,summary,False,7,5,dramatic
+https://www.youtube.com/shorts/lU4Sec9v6D4,17,History,hit,yes,historical_event,False,False,3,False,True,False,curiosity,False,3,explainer,shock_fact,False,False,True,summary,False,6,4,matter_of_fact
+https://www.youtube.com/shorts/CJ1CSuMjIio,17,History,hit,yes,historical_event,False,False,3,False,True,False,curiosity,False,3,explainer,shock_fact,False,False,False,summary,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/81zPiWRDl2A,17,History,flop,yes,historical_event,False,False,3,False,True,True,awe,False,5,story,shock_fact,False,False,True,summary,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/XBpb8OkHQho,17,History,flop,yes,historical_event,True,False,4,False,True,True,curiosity,False,3,explainer,bold_claim,False,False,True,summary,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/8ayd-purggE,17,History,flop,yes,historical_event,True,False,4,False,False,True,curiosity,False,5,story,shock_fact,False,False,True,summary,False,6,4,matter_of_fact
+https://www.youtube.com/shorts/HuSLSlrtU0w,17,History,flop,yes,famous_person,True,False,4,False,False,False,curiosity,False,4,explainer,shock_fact,False,False,True,summary,False,6,5,matter_of_fact
+https://www.youtube.com/shorts/6w71D7wxrSI,17,History,flop,yes,historical_event,False,False,2,False,False,False,awe,False,3,explainer,bold_claim,False,False,False,summary,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/iF8LEcaaFEA,18,History,hit,no,food,False,True,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/v4HcEUZQ1Es,18,History,hit,no,other,False,False,2,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/cat6bDp7Yxc,18,History,hit,no,other,False,False,1,False,False,False,none,False,2,other,other,True,False,False,abrupt,False,1,1,matter_of_fact
+https://www.youtube.com/shorts/EvOkz6SpYjc,18,History,hit,no,space_science,False,True,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/moBo0NuyewI,18,History,hit,no,historical_event,False,False,3,False,True,True,fear,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/fRCmxZL8iTc,18,History,flop,no,other,False,False,2,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/rSa4OUrnsTg,18,History,flop,no,historical_event,True,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/Z50ZH6BHuZk,18,History,flop,no,historical_event,False,False,3,False,True,True,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/PQqN9q01icQ,18,History,flop,no,human_body_health,False,True,4,False,True,False,curiosity,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/P3vkhxPeHvI,18,History,flop,no,technology_vehicles,False,True,4,False,True,False,curiosity,False,3,explainer,question,False,False,True,call_to_action,True,6,3,matter_of_fact
+https://www.youtube.com/shorts/acdENlAMjAM,19,Scary / mystery,hit,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/xZINRV_N6UM,19,Scary / mystery,hit,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/aVbxFgq4rSU,19,Scary / mystery,hit,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/T2cxYSHmV5s,19,Scary / mystery,hit,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/on6kALjg2NY,19,Scary / mystery,hit,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/bVGDPxlW0SM,19,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/dMNQqE3dmzg,19,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/WExN03PHQhE,19,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/JZ0QCoQnWXk,19,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/q4Blbv2nNR4,19,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/cHCDTkYMPJE,20,Scary / mystery,hit,no,games_fiction,False,False,2,False,True,False,curiosity,False,2,other,other,True,False,False,abrupt,False,1,1,matter_of_fact
+https://www.youtube.com/shorts/9PP92yEQiv8,20,Scary / mystery,hit,no,supernatural_horror,False,False,2,False,True,True,fear,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/oFPosRbvJic,20,Scary / mystery,hit,no,other,False,False,2,False,True,False,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/0tBuoclxkBk,20,Scary / mystery,hit,no,animals,False,False,3,False,False,False,none,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/n-KnFHZwE_g,20,Scary / mystery,hit,no,supernatural_horror,False,False,3,False,True,True,fear,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/nbutDyM23Mg,20,Scary / mystery,flop,no,supernatural_horror,True,False,3,False,True,True,fear,False,4,other,other,False,False,False,abrupt,False,1,1,eerie
+https://www.youtube.com/shorts/wdPAbxYzdM0,20,Scary / mystery,flop,no,games_fiction,False,False,2,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/eArD-lY4Nek,20,Scary / mystery,flop,no,games_fiction,False,False,3,False,False,False,humor,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/g1XFUl_rPwY,20,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,True,fear,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/TdI2xl0Rp2I,20,Scary / mystery,flop,no,supernatural_horror,False,False,2,False,True,False,curiosity,False,3,other,other,False,False,False,loop_back,False,1,1,eerie
+https://www.youtube.com/shorts/dhMZMFo1iLs,21,Scary / mystery,hit,yes,relationships_family,False,False,3,False,True,False,outrage,False,3,dialogue,scene_or_pov,False,False,True,loop_back,False,3,2,dramatic
+https://www.youtube.com/shorts/P-mbg7OBF9w,21,Scary / mystery,hit,yes,crime_danger,False,False,3,False,True,False,curiosity,False,3,dialogue,other,False,False,True,cliffhanger,False,3,4,dramatic
+https://www.youtube.com/shorts/_Hr9KS8ZDo0,21,Scary / mystery,hit,yes,relationships_family,False,True,4,False,True,False,outrage,True,3,dialogue,scene_or_pov,False,True,False,abrupt,False,3,2,dramatic
+https://www.youtube.com/shorts/i1saiSLBE1c,21,Scary / mystery,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,4,dialogue,question,False,False,True,cliffhanger,False,3,2,dramatic
+https://www.youtube.com/shorts/f_tiKPEz1u8,21,Scary / mystery,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,3,dialogue,bold_claim,False,False,True,loop_back,False,3,2,funny
+https://www.youtube.com/shorts/rTr4u6D5x04,21,Scary / mystery,flop,no,other,False,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/qvpbT0Aiqf4,21,Scary / mystery,flop,no,relationships_family,False,True,4,False,True,False,outrage,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/mAk1vQdrse0,21,Scary / mystery,flop,yes,crime_danger,False,False,3,False,True,True,curiosity,False,4,dialogue,scene_or_pov,False,True,True,twist_or_punchline,False,4,2,dramatic
+https://www.youtube.com/shorts/nNBqbOQQrj4,21,Scary / mystery,flop,yes,relationships_family,False,True,4,False,True,False,outrage,False,3,dialogue,scene_or_pov,False,True,True,cliffhanger,False,4,2,dramatic
+https://www.youtube.com/shorts/6ft7sRX9ItA,21,Scary / mystery,flop,yes,war_military,False,False,3,False,True,False,curiosity,False,4,dialogue,question,False,False,True,cliffhanger,False,5,3,dramatic
+https://www.youtube.com/shorts/VTJLSVSIfkQ,22,Scary / mystery,hit,yes,everyday_life,False,True,4,True,True,False,curiosity,False,5,story,scene_or_pov,False,False,True,loop_back,True,14,4,eerie
+https://www.youtube.com/shorts/OqJT7oC14KM,22,Scary / mystery,hit,yes,supernatural_horror,False,False,4,True,True,True,fear,False,4,story,shock_fact,False,False,True,call_to_action,True,9,4,eerie
+https://www.youtube.com/shorts/j1vrfEnEiI8,22,Scary / mystery,hit,yes,supernatural_horror,False,False,3,True,True,True,fear,True,4,story,shock_fact,False,True,True,call_to_action,True,9,4,eerie
+https://www.youtube.com/shorts/Q2VNv0yGQ_c,22,Scary / mystery,hit,yes,human_body_health,False,True,5,True,True,False,humor,False,5,story,scene_or_pov,False,False,True,call_to_action,True,12,4,funny
+https://www.youtube.com/shorts/3pJy5whdcvk,22,Scary / mystery,hit,yes,everyday_life,False,True,4,True,True,False,curiosity,False,4,story,scene_or_pov,False,False,True,loop_back,True,14,4,eerie
+https://www.youtube.com/shorts/jC-I7zJqa84,22,Scary / mystery,flop,yes,everyday_life,False,True,4,True,True,False,curiosity,True,4,story,bold_claim,False,False,True,call_to_action,True,14,4,funny
+https://www.youtube.com/shorts/FVSsLRp0Yhw,22,Scary / mystery,flop,yes,games_fiction,False,False,3,True,True,False,curiosity,True,4,story,scene_or_pov,False,False,True,call_to_action,True,9,4,inspirational
+https://www.youtube.com/shorts/aau9ymfDGWs,22,Scary / mystery,flop,yes,food,False,True,4,True,True,False,curiosity,False,4,story,shock_fact,False,False,True,call_to_action,True,12,4,eerie
+https://www.youtube.com/shorts/mXKqcJqIRXo,22,Scary / mystery,flop,yes,games_fiction,False,False,3,True,True,False,humor,False,4,story,scene_or_pov,False,False,True,call_to_action,True,9,4,funny
+https://www.youtube.com/shorts/n6U7V-P_WBI,22,Scary / mystery,flop,yes,human_body_health,False,True,4,True,True,False,humor,False,4,story,scene_or_pov,False,False,True,loop_back,True,9,4,eerie
+https://www.youtube.com/shorts/RJnL9dbQoyQ,23,Scary / mystery,hit,yes,famous_person,True,False,4,False,True,False,curiosity,False,3,story,bold_claim,False,True,True,cliffhanger,False,7,3,eerie
+https://www.youtube.com/shorts/mzrfhWUdTW8,23,Scary / mystery,hit,yes,supernatural_horror,True,False,4,True,True,True,fear,False,4,story,shock_fact,False,False,True,cliffhanger,False,9,4,eerie
+https://www.youtube.com/shorts/X9kH2y_u0js,23,Scary / mystery,hit,yes,famous_person,True,False,4,False,True,True,fear,False,4,story,bold_claim,False,False,True,loop_back,False,7,4,eerie
+https://www.youtube.com/shorts/oTR-475eJyM,23,Scary / mystery,hit,yes,supernatural_horror,False,False,3,False,True,True,fear,False,3,story,bold_claim,False,False,True,cliffhanger,False,9,4,eerie
+https://www.youtube.com/shorts/WkxYNVWrIaE,23,Scary / mystery,hit,yes,famous_person,False,False,3,False,True,False,fear,False,2,story,shock_fact,False,False,True,cliffhanger,False,9,4,eerie
+https://www.youtube.com/shorts/41VP6Vdqzfg,23,Scary / mystery,flop,yes,technology_vehicles,True,False,4,True,True,False,outrage,True,3,explainer,bold_claim,False,True,True,call_to_action,True,4,4,dramatic
+https://www.youtube.com/shorts/25ro_EPSk44,23,Scary / mystery,flop,yes,famous_person,True,False,4,False,True,False,curiosity,False,3,story,shock_fact,False,False,True,call_to_action,True,5,5,dramatic
+https://www.youtube.com/shorts/pKtj6RK1CdY,23,Scary / mystery,flop,yes,everyday_life,False,True,3,False,False,False,none,False,2,list,bold_claim,False,False,True,abrupt,False,5,3,matter_of_fact
+https://www.youtube.com/shorts/rrS_KPOy-OA,23,Scary / mystery,flop,yes,historical_event,True,False,4,False,True,True,curiosity,False,3,other,bold_claim,False,False,True,cliffhanger,False,3,4,dramatic
+https://www.youtube.com/shorts/cSpXGIBtGeY,23,Scary / mystery,flop,yes,supernatural_horror,False,False,3,False,True,True,fear,False,3,story,shock_fact,False,False,True,question_to_viewer,True,9,3,eerie
+https://www.youtube.com/shorts/tuiKY7zoLKs,24,Scary / mystery,hit,no,supernatural_horror,False,False,3,False,True,True,fear,False,4,story,story_start,False,False,True,moral_or_lesson,False,7,4,eerie
+https://www.youtube.com/shorts/N4Ii408SSEk,24,Scary / mystery,hit,no,supernatural_horror,False,False,3,False,True,True,fear,False,4,story,scene_or_pov,False,False,True,question_to_viewer,False,9,4,eerie
+https://www.youtube.com/shorts/kjqWvJQN3V8,24,Scary / mystery,hit,no,supernatural_horror,False,True,4,False,True,True,fear,True,4,story,bold_claim,False,True,True,loop_back,False,9,4,eerie
+https://www.youtube.com/shorts/K5bW9Canlts,24,Scary / mystery,hit,no,food,False,True,3,False,True,False,curiosity,True,4,story,bold_claim,False,True,True,twist_or_punchline,True,9,4,eerie
+https://www.youtube.com/shorts/lmBDjrfzNio,24,Scary / mystery,hit,no,supernatural_horror,False,False,3,False,True,True,fear,True,4,story,bold_claim,False,True,True,cliffhanger,False,7,4,eerie
+https://www.youtube.com/shorts/iw9-fT58I_A,24,Scary / mystery,flop,no,other,False,False,1,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/J81nq2J0C_I,24,Scary / mystery,flop,no,other,False,False,1,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/aIzQFg8mQ3U,24,Scary / mystery,flop,no,other,False,False,1,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/S39yMPv9-XY,24,Scary / mystery,flop,no,other,False,False,1,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/mlZFZLj0NFs,24,Scary / mystery,flop,no,other,False,False,1,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/STzgOOsZ6r8,25,Scary / mystery,hit,no,other,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/OoKAngm8uds,25,Scary / mystery,hit,no,other,False,False,4,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/Ls8QHWFjH-g,25,Scary / mystery,hit,no,other,False,False,4,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/V2KUqi9fv4U,25,Scary / mystery,hit,no,historical_event,False,False,3,False,True,True,fear,False,3,list,list_promise,False,False,True,cliffhanger,False,6,4,eerie
+https://www.youtube.com/shorts/dNJ2mSf17tc,25,Scary / mystery,hit,no,crime_danger,True,False,4,False,True,True,curiosity,False,4,story,bold_claim,True,False,True,cliffhanger,False,6,5,dramatic
+https://www.youtube.com/shorts/L5h8MsWo_n0,25,Scary / mystery,flop,no,historical_event,False,False,4,False,True,False,curiosity,False,3,list,list_promise,False,False,False,abrupt,False,9,5,matter_of_fact
+https://www.youtube.com/shorts/4-FxSz97WX0,25,Scary / mystery,flop,no,nature_disasters,False,False,3,False,True,False,curiosity,False,4,list,list_promise,False,False,False,abrupt,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/ifZ6JY2M984,25,Scary / mystery,flop,no,famous_person,True,False,3,False,True,False,curiosity,False,3,list,list_promise,False,True,False,abrupt,False,9,5,matter_of_fact
+https://www.youtube.com/shorts/56Ru6SwFRuI,25,Scary / mystery,flop,no,historical_event,True,False,4,False,True,False,curiosity,True,3,list,bold_claim,False,True,False,abrupt,False,6,5,matter_of_fact
+https://www.youtube.com/shorts/Ci3Y_ddM90g,25,Scary / mystery,flop,no,historical_event,False,False,3,False,True,True,awe,True,3,list,bold_claim,False,True,False,abrupt,False,10,5,matter_of_fact
+https://www.youtube.com/shorts/IYVO-_TfXZY,26,Reddit / story narration,hit,yes,money,False,False,4,False,True,False,curiosity,False,2,story,question,False,False,True,twist_or_punchline,False,7,5,matter_of_fact
+https://www.youtube.com/shorts/MIFA9y9-hJ4,26,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,humor,True,2,story,question,False,True,True,twist_or_punchline,False,8,5,funny
+https://www.youtube.com/shorts/IYg7KMRblVA,26,Reddit / story narration,hit,yes,relationships_family,False,True,3,False,True,False,curiosity,False,3,story,shock_fact,False,False,True,cliffhanger,False,9,4,dramatic
+https://www.youtube.com/shorts/fbdBXusRvNw,26,Reddit / story narration,hit,yes,crime_danger,False,True,4,False,True,False,curiosity,False,4,story,question,False,False,True,summary,False,9,4,funny
+https://www.youtube.com/shorts/PpS4buUcUqI,26,Reddit / story narration,hit,yes,everyday_life,False,True,3,False,True,False,curiosity,True,2,story,question,False,True,True,moral_or_lesson,False,9,4,matter_of_fact
+https://www.youtube.com/shorts/UCHln5GCHhk,26,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,outrage,True,3,story,question,False,True,True,twist_or_punchline,False,9,5,dramatic
+https://www.youtube.com/shorts/ecof7-8WIgw,26,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,True,curiosity,False,3,story,question,False,True,True,summary,False,9,5,matter_of_fact
+https://www.youtube.com/shorts/x35OlznDM84,26,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,curiosity,True,3,story,question,True,True,True,loop_back,False,9,4,dramatic
+https://www.youtube.com/shorts/s5xZN_6ZPA4,26,Reddit / story narration,flop,yes,money,False,True,4,True,True,False,curiosity,True,3,story,question,False,True,True,moral_or_lesson,False,9,5,matter_of_fact
+https://www.youtube.com/shorts/f-czwBjHbtA,26,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,sadness,False,3,story,bold_claim,False,False,True,abrupt,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/wXJjTUasR1g,27,Reddit / story narration,hit,yes,everyday_life,False,True,4,False,True,False,outrage,True,3,story,scene_or_pov,False,True,True,cliffhanger,False,6,4,dramatic
+https://www.youtube.com/shorts/epfsJnMDKJQ,27,Reddit / story narration,hit,yes,relationships_family,False,False,3,False,True,False,outrage,False,3,story,shock_fact,False,False,True,cliffhanger,False,7,5,dramatic
+https://www.youtube.com/shorts/4BTnKjpVcWY,27,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,3,story,shock_fact,False,False,True,cliffhanger,False,7,5,dramatic
+https://www.youtube.com/shorts/SyAEupMBkhE,27,Reddit / story narration,hit,yes,relationships_family,False,True,3,False,True,False,sadness,False,3,story,story_start,True,False,True,abrupt,False,9,4,dramatic
+https://www.youtube.com/shorts/IY3s77doCng,27,Reddit / story narration,hit,yes,money,False,False,3,False,True,False,outrage,False,3,story,scene_or_pov,False,False,True,twist_or_punchline,False,9,5,dramatic
+https://www.youtube.com/shorts/uVQ7xEU2Bn4,27,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,curiosity,False,3,story,scene_or_pov,True,False,True,question_to_viewer,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/hxad10k8iA0,27,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,curiosity,False,2,story,question,True,False,True,question_to_viewer,False,7,3,matter_of_fact
+https://www.youtube.com/shorts/8Z7wQeN91TQ,27,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,curiosity,False,2,story,story_start,True,False,True,abrupt,False,7,4,dramatic
+https://www.youtube.com/shorts/1LrwROkWhuM,27,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,curiosity,False,2,story,scene_or_pov,True,False,True,question_to_viewer,False,9,5,dramatic
+https://www.youtube.com/shorts/rey3ffOu66M,27,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,curiosity,False,2,story,story_start,True,False,True,abrupt,False,6,2,dramatic
+https://www.youtube.com/shorts/zRgIKpXdyrI,28,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,curiosity,False,3,story,story_start,False,False,True,moral_or_lesson,False,9,4,dramatic
+https://www.youtube.com/shorts/Bty2Fp1RuRc,28,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,True,3,story,shock_fact,False,False,True,moral_or_lesson,False,9,4,dramatic
+https://www.youtube.com/shorts/D2JICw7nkP4,28,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,3,story,story_start,True,False,True,twist_or_punchline,False,7,4,matter_of_fact
+https://www.youtube.com/shorts/Oh3i1B9VsK4,28,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,4,story,shock_fact,False,False,True,loop_back,False,9,5,dramatic
+https://www.youtube.com/shorts/XXLTFwbJrmY,28,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,True,3,story,bold_claim,False,False,True,twist_or_punchline,False,9,5,dramatic
+https://www.youtube.com/shorts/X4X0IWqJkdE,28,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,outrage,True,4,story,scene_or_pov,False,False,True,twist_or_punchline,False,9,4,funny
+https://www.youtube.com/shorts/thOfrKgyGkI,28,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,humor,True,3,story,scene_or_pov,False,False,True,moral_or_lesson,False,6,4,funny
+https://www.youtube.com/shorts/9k6H-zqqLyM,28,Reddit / story narration,flop,yes,relationships_family,False,True,4,True,True,False,outrage,True,4,story,shock_fact,False,False,True,abrupt,False,9,5,dramatic
+https://www.youtube.com/shorts/cGreW9aIFps,28,Reddit / story narration,flop,yes,relationships_family,False,False,4,False,True,False,sadness,False,4,story,story_start,True,False,True,loop_back,False,7,4,dramatic
+https://www.youtube.com/shorts/YpByzzVF-VY,28,Reddit / story narration,flop,yes,relationships_family,False,True,5,False,True,False,outrage,True,4,story,shock_fact,False,False,True,question_to_viewer,False,9,5,dramatic
+https://www.youtube.com/shorts/-5DQ-MvQo60,29,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,4,dialogue,other,False,False,True,loop_back,False,3,2,dramatic
+https://www.youtube.com/shorts/3VCJTf2qMcc,29,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,4,dialogue,scene_or_pov,True,False,True,loop_back,False,3,2,eerie
+https://www.youtube.com/shorts/0Mrf2KRjsY4,29,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,True,4,dialogue,scene_or_pov,False,False,False,loop_back,False,1,2,dramatic
+https://www.youtube.com/shorts/zeAFdnJHt50,29,Reddit / story narration,hit,yes,relationships_family,False,False,4,False,True,False,outrage,False,4,dialogue,bold_claim,False,False,True,cliffhanger,False,4,3,dramatic
+https://www.youtube.com/shorts/VrkI33Afcho,29,Reddit / story narration,hit,yes,relationships_family,False,True,4,False,True,False,outrage,False,3,dialogue,question,False,True,True,twist_or_punchline,False,3,2,dramatic
+https://www.youtube.com/shorts/3DKbJqafkHc,29,Reddit / story narration,flop,yes,relationships_family,False,True,3,False,True,False,curiosity,False,3,story,story_start,False,False,True,cliffhanger,False,6,3,dramatic
+https://www.youtube.com/shorts/RAgH4kiD_TQ,29,Reddit / story narration,flop,yes,games_fiction,False,False,2,False,True,False,curiosity,False,2,story,scene_or_pov,False,False,True,cliffhanger,False,5,3,dramatic
+https://www.youtube.com/shorts/DxkN9JklbRk,29,Reddit / story narration,flop,yes,relationships_family,False,False,3,False,True,False,sadness,False,3,story,shock_fact,False,False,True,cliffhanger,False,5,4,dramatic
+https://www.youtube.com/shorts/DyM9EjM0hZU,29,Reddit / story narration,flop,yes,other,False,False,1,False,False,False,none,False,1,story,story_start,False,False,True,cliffhanger,False,7,3,dramatic
+https://www.youtube.com/shorts/N4elWeacy8g,29,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,outrage,False,3,dialogue,other,False,False,True,cliffhanger,False,3,3,dramatic
+https://www.youtube.com/shorts/bx8j86L2N_g,30,Reddit / story narration,hit,yes,relationships_family,False,True,3,False,True,False,humor,True,4,story,question,False,True,True,twist_or_punchline,False,9,5,dramatic
+https://www.youtube.com/shorts/lS8Ece6uzSM,30,Reddit / story narration,hit,yes,relationships_family,False,False,3,False,True,False,curiosity,False,3,story,shock_fact,False,False,True,twist_or_punchline,False,14,5,dramatic
+https://www.youtube.com/shorts/WnZjw6Bfg88,30,Reddit / story narration,hit,yes,everyday_life,False,True,4,False,True,False,curiosity,True,2,story,question,False,True,True,loop_back,False,9,4,dramatic
+https://www.youtube.com/shorts/4JfKQM_6ZUg,30,Reddit / story narration,hit,yes,war_military,False,False,3,False,True,True,curiosity,True,4,story,shock_fact,False,False,True,twist_or_punchline,False,9,5,dramatic
+https://www.youtube.com/shorts/hVUR8ql0UHA,30,Reddit / story narration,hit,yes,school_work,False,True,4,False,True,False,curiosity,True,3,story,question,False,True,True,loop_back,False,9,5,funny
+https://www.youtube.com/shorts/fe_ufgmQI6s,30,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,sadness,True,3,story,bold_claim,False,False,True,twist_or_punchline,False,9,4,dramatic
+https://www.youtube.com/shorts/gg2advjFj_k,30,Reddit / story narration,flop,yes,school_work,False,True,4,False,True,False,curiosity,False,3,story,bold_claim,False,False,True,twist_or_punchline,False,9,4,dramatic
+https://www.youtube.com/shorts/O4HhmwGZnIo,30,Reddit / story narration,flop,yes,relationships_family,False,False,3,True,True,False,curiosity,True,3,story,shock_fact,False,False,True,twist_or_punchline,False,9,5,dramatic
+https://www.youtube.com/shorts/mTcz1MVYLyY,30,Reddit / story narration,flop,yes,relationships_family,False,True,4,False,True,False,humor,True,4,story,question,False,True,True,moral_or_lesson,False,14,4,funny
+https://www.youtube.com/shorts/eJY9aAslmpU,30,Reddit / story narration,flop,yes,everyday_life,False,True,3,False,True,False,curiosity,True,3,story,question,False,True,True,loop_back,False,9,5,dramatic
+https://www.youtube.com/shorts/WIG_A-iTpPE,31,Reddit / story narration,hit,no,relationships_family,False,True,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/YF6NosDuUWo,31,Reddit / story narration,hit,no,relationships_family,False,True,4,False,True,False,outrage,False,3,story,story_start,False,False,True,question_to_viewer,False,7,3,dramatic
+https://www.youtube.com/shorts/e5K48W4aZPM,31,Reddit / story narration,hit,no,relationships_family,False,True,3,False,True,False,humor,True,3,story,question,False,True,True,question_to_viewer,False,6,4,funny
+https://www.youtube.com/shorts/UV5darZpMp8,31,Reddit / story narration,hit,no,relationships_family,False,True,4,False,True,False,curiosity,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/IE7HDXFm9Ss,31,Reddit / story narration,hit,no,relationships_family,False,True,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/4yC9gqUeoCY,31,Reddit / story narration,flop,no,relationships_family,False,True,4,False,True,False,sadness,True,3,story,question,False,False,True,question_to_viewer,False,9,3,dramatic
+https://www.youtube.com/shorts/YovaAHTtd-8,31,Reddit / story narration,flop,no,school_work,False,True,4,True,True,False,outrage,False,3,story,shock_fact,False,False,True,question_to_viewer,False,9,4,dramatic
+https://www.youtube.com/shorts/FPLWa9HiGeA,31,Reddit / story narration,flop,no,school_work,False,True,4,False,True,False,curiosity,True,3,story,story_start,True,False,True,question_to_viewer,False,9,3,matter_of_fact
+https://www.youtube.com/shorts/onKMpHMMCCQ,31,Reddit / story narration,flop,no,relationships_family,False,True,4,False,True,False,curiosity,True,2,story,question,False,True,True,moral_or_lesson,False,7,3,dramatic
+https://www.youtube.com/shorts/AUIBSI4Dl8o,31,Reddit / story narration,flop,no,relationships_family,False,True,4,False,True,False,sadness,False,4,story,shock_fact,False,False,True,moral_or_lesson,False,9,3,dramatic
+https://www.youtube.com/shorts/m_Ay8QpoiTE,32,Motivation / stoic,hit,yes,famous_person,True,True,4,False,True,False,curiosity,True,2,dialogue,question,False,True,True,abrupt,False,4,2,dramatic
+https://www.youtube.com/shorts/ERpiHYV_IJU,32,Motivation / stoic,hit,yes,famous_person,True,False,2,False,False,False,curiosity,False,2,story,story_start,True,False,True,question_to_viewer,False,4,3,calm
+https://www.youtube.com/shorts/Jp4MLoQgy_g,32,Motivation / stoic,hit,yes,famous_person,True,False,3,False,True,False,curiosity,False,2,story,story_start,True,False,True,moral_or_lesson,False,6,4,dramatic
+https://www.youtube.com/shorts/yjMbdf-eGy4,32,Motivation / stoic,hit,yes,famous_person,True,False,3,False,True,False,curiosity,True,2,story,story_start,True,False,True,moral_or_lesson,False,4,3,matter_of_fact
+https://www.youtube.com/shorts/2v4CUk3AlP8,32,Motivation / stoic,hit,yes,relationships_family,False,True,3,False,False,False,curiosity,True,2,quote_or_speech,question,False,True,True,moral_or_lesson,False,4,3,matter_of_fact
+https://www.youtube.com/shorts/D-JSUttzXVM,32,Motivation / stoic,flop,yes,space_science,True,False,4,False,True,True,fear,False,2,explainer,question,False,False,True,summary,False,5,2,matter_of_fact
+https://www.youtube.com/shorts/scklB2io3fg,32,Motivation / stoic,flop,yes,relationships_family,False,True,4,False,True,False,curiosity,False,2,explainer,bold_claim,False,False,True,moral_or_lesson,False,4,4,matter_of_fact
+https://www.youtube.com/shorts/2BIY-VHMTBU,32,Motivation / stoic,flop,yes,relationships_family,False,True,4,False,True,False,curiosity,False,2,explainer,bold_claim,False,True,True,question_to_viewer,False,4,2,matter_of_fact
+https://www.youtube.com/shorts/I8LTqSaJWlQ,32,Motivation / stoic,flop,yes,famous_person,True,False,3,False,True,False,curiosity,False,2,other,other,True,False,True,abrupt,False,3,2,matter_of_fact
+https://www.youtube.com/shorts/crtFFqjAIo4,32,Motivation / stoic,flop,yes,relationships_family,False,False,3,False,True,False,curiosity,True,1,quote_or_speech,bold_claim,False,True,True,abrupt,False,5,3,matter_of_fact
+https://www.youtube.com/shorts/6Os6UldsyO4,33,Motivation / stoic,hit,no,famous_person,True,False,3,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/7EQf7_PXkg0,33,Motivation / stoic,hit,no,other,False,False,2,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/seePqrvbSzw,33,Motivation / stoic,hit,no,famous_person,True,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/JHCJtI33TOo,33,Motivation / stoic,hit,no,relationships_family,False,True,3,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/blhwYPgectI,33,Motivation / stoic,hit,no,other,False,False,3,False,False,False,outrage,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/0ClSx356TvQ,33,Motivation / stoic,flop,no,other,False,False,2,False,False,False,none,True,1,,,,,,,,,,
+https://www.youtube.com/shorts/z-MwySuF2h8,33,Motivation / stoic,flop,no,other,False,False,3,False,True,False,curiosity,True,1,,,,,,,,,,
+https://www.youtube.com/shorts/eaELo602f6I,33,Motivation / stoic,flop,no,famous_person,False,False,2,False,False,False,curiosity,True,1,,,,,,,,,,
+https://www.youtube.com/shorts/F-fz--UzkLo,33,Motivation / stoic,flop,no,relationships_family,False,True,3,False,False,False,none,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/Qmk-vnSk8jQ,33,Motivation / stoic,flop,no,other,False,False,2,False,True,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/nUVuieNcnr8,34,Motivation / stoic,hit,no,everyday_life,False,True,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/A_9jQlaDcHI,34,Motivation / stoic,hit,no,human_body_health,False,True,4,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/PwOMQ1mfUkI,34,Motivation / stoic,hit,no,human_body_health,False,True,4,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/nwJfxzTEqU4,34,Motivation / stoic,hit,no,human_body_health,False,True,5,False,True,True,fear,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/_dPQL6J1p_g,34,Motivation / stoic,hit,no,food,False,True,5,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/Xe7ccFw8c9M,34,Motivation / stoic,flop,no,relationships_family,False,True,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/4N2Ztd_1x00,34,Motivation / stoic,flop,no,human_body_health,False,True,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/F0Cv8pGOHks,34,Motivation / stoic,flop,no,money,False,True,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/eiMnBs10wkc,34,Motivation / stoic,flop,no,human_body_health,False,True,5,False,True,True,fear,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/vKD2eRUV_wc,34,Motivation / stoic,flop,no,other,False,False,2,False,True,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/8Tg4D4F4MjU,35,Motivation / stoic,hit,no,other,False,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/j_UnGm7rqps,35,Motivation / stoic,hit,no,relationships_family,False,True,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/s_eFLta7qPQ,35,Motivation / stoic,hit,no,relationships_family,False,True,4,False,False,False,sadness,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/7rgtSmuZeGE,35,Motivation / stoic,hit,no,famous_person,True,False,3,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/gROfTKL_gGI,35,Motivation / stoic,hit,no,human_body_health,False,True,4,False,True,True,fear,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/x1PmPV4U3JQ,35,Motivation / stoic,flop,no,famous_person,True,False,3,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/GgEqVkhNed8,35,Motivation / stoic,flop,no,supernatural_horror,False,False,3,True,True,False,fear,True,4,,,,,,,,,,
+https://www.youtube.com/shorts/1uDMKRRXaeU,35,Motivation / stoic,flop,no,human_body_health,False,True,4,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/rwJtcFCZ4pk,35,Motivation / stoic,flop,no,other,False,False,3,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/uX6UXsC81jo,35,Motivation / stoic,flop,no,everyday_life,False,True,4,False,True,True,fear,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/kqzu5-XsfCQ,36,Motivation / stoic,hit,no,famous_person,True,False,3,False,True,False,awe,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/1BPiitLOFB8,36,Motivation / stoic,hit,no,famous_person,True,False,2,False,False,False,awe,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/Cl5_T1VR_bk,36,Motivation / stoic,hit,no,famous_person,True,False,2,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/nOlNbJthxxk,36,Motivation / stoic,hit,no,famous_person,True,False,2,False,True,False,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/hnjezD7Dt_k,36,Motivation / stoic,hit,no,other,False,False,2,False,False,False,none,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/gPhv3RvYEDk,36,Motivation / stoic,flop,no,games_fiction,True,False,4,False,False,False,humor,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/VLHy0fQt4Vk,36,Motivation / stoic,flop,no,other,False,False,2,False,True,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/j2AWSHRinmI,36,Motivation / stoic,flop,no,other,True,False,3,False,False,False,awe,False,2,list,list_promise,False,False,False,abrupt,False,8,4,matter_of_fact
+https://www.youtube.com/shorts/qLYRLtvvKAQ,36,Motivation / stoic,flop,no,relationships_family,False,False,4,False,True,False,curiosity,True,2,explainer,bold_claim,True,False,True,call_to_action,True,5,3,matter_of_fact
+https://www.youtube.com/shorts/ozHbvtJI2Eg,36,Motivation / stoic,flop,no,other,False,False,3,False,True,False,curiosity,True,1,list,list_promise,False,False,False,call_to_action,True,10,2,inspirational
+https://www.youtube.com/shorts/9pO_te9rvTY,37,Science / space,hit,yes,animals,False,False,4,False,True,True,curiosity,False,4,story,shock_fact,False,False,True,question_to_viewer,True,5,3,dramatic
+https://www.youtube.com/shorts/TGDhyklMkXk,37,Science / space,hit,yes,technology_vehicles,True,False,4,True,True,True,curiosity,False,4,explainer,scene_or_pov,False,False,True,call_to_action,True,6,5,matter_of_fact
+https://www.youtube.com/shorts/3i1uUovW6Dk,37,Science / space,hit,yes,animals,False,False,4,True,True,True,curiosity,True,4,explainer,bold_claim,False,True,True,question_to_viewer,True,7,5,matter_of_fact
+https://www.youtube.com/shorts/KnmgkV0u7QY,37,Science / space,hit,no,space_science,False,False,4,True,True,True,curiosity,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/nsdugDX6H1E,37,Science / space,hit,no,animals,True,False,4,False,True,True,awe,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/3N5SIaWwNGs,37,Science / space,flop,yes,war_military,False,False,3,False,True,True,fear,False,4,explainer,bold_claim,True,True,True,question_to_viewer,True,7,5,dramatic
+https://www.youtube.com/shorts/oziW6lIZphc,37,Science / space,flop,yes,space_science,False,True,4,True,True,False,curiosity,False,3,explainer,question,False,True,True,call_to_action,True,6,4,matter_of_fact
+https://www.youtube.com/shorts/6bTCqpnw58E,37,Science / space,flop,yes,space_science,True,False,4,False,True,False,curiosity,False,4,explainer,shock_fact,False,False,True,cliffhanger,True,6,5,matter_of_fact
+https://www.youtube.com/shorts/ZsXds-ZVbSE,37,Science / space,flop,no,historical_event,False,False,3,False,True,False,curiosity,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/Ae9JKFKg5cQ,37,Science / space,flop,yes,space_science,False,False,4,True,True,True,curiosity,False,3,explainer,shock_fact,False,False,True,question_to_viewer,True,6,4,matter_of_fact
+https://www.youtube.com/shorts/fGXoXdd1sR8,38,Science / space,hit,no,space_science,False,False,4,True,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/38SXgtbgMCc,38,Science / space,hit,no,other,False,False,2,False,True,False,curiosity,False,1,,,,,,,,,,
+https://www.youtube.com/shorts/1YTfIaSiOw0,38,Science / space,hit,no,space_science,False,False,4,False,True,True,fear,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/GBpw3iXzjfk,38,Science / space,hit,no,space_science,False,False,4,False,True,True,fear,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/D4op9Q4OX5A,38,Science / space,hit,no,space_science,False,False,3,False,True,False,awe,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/xjiwV4QcgLc,38,Science / space,flop,no,space_science,True,False,4,False,True,True,awe,False,4,,,,,,,,,,
+https://www.youtube.com/shorts/bcwtTGgwnEY,38,Science / space,flop,no,space_science,False,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/Fo7MD75_o7c,38,Science / space,flop,no,other,True,False,4,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/pjSCN56aT1M,38,Science / space,flop,no,space_science,False,False,3,False,True,False,curiosity,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/5-nBX582dl8,38,Science / space,flop,no,space_science,False,False,4,False,True,False,curiosity,True,2,,,,,,,,,,
+https://www.youtube.com/shorts/3i8hoTX2RTU,39,Science / space,hit,yes,space_science,True,False,4,True,True,False,curiosity,False,4,explainer,question,False,True,True,loop_back,False,4,4,calm
+https://www.youtube.com/shorts/i7GMSizCdCc,39,Science / space,hit,yes,space_science,False,True,4,False,True,False,curiosity,True,4,explainer,question,False,True,True,loop_back,False,3,4,matter_of_fact
+https://www.youtube.com/shorts/AtpO_rjpG8M,39,Science / space,hit,yes,space_science,False,False,3,True,True,False,curiosity,False,3,explainer,greeting_or_intro,True,False,True,abrupt,False,5,3,matter_of_fact
+https://www.youtube.com/shorts/6Vic_UKBHA8,39,Science / space,hit,yes,space_science,False,False,3,False,False,False,awe,False,4,explainer,question,False,True,True,loop_back,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/rNWj0K7bfVA,39,Science / space,hit,yes,space_science,False,False,3,False,False,False,curiosity,False,3,explainer,question,False,True,True,loop_back,False,4,4,matter_of_fact
+https://www.youtube.com/shorts/0r3XxdTS5s8,39,Science / space,flop,yes,space_science,False,False,4,False,True,True,fear,False,4,list,list_promise,False,True,True,cliffhanger,False,5,5,eerie
+https://www.youtube.com/shorts/Dzk2_9FpZUI,39,Science / space,flop,yes,space_science,False,False,4,True,True,False,awe,True,5,list,scene_or_pov,False,True,False,abrupt,False,3,5,matter_of_fact
+https://www.youtube.com/shorts/aQxTns4fYI0,39,Science / space,flop,yes,supernatural_horror,False,False,3,False,True,False,curiosity,False,3,list,list_promise,False,True,False,abrupt,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/Wa7FCOEPWmQ,39,Science / space,flop,yes,space_science,False,False,2,False,True,False,curiosity,False,3,list,list_promise,True,False,False,cliffhanger,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/hX3MR2atTmY,39,Science / space,flop,yes,nature_disasters,True,False,4,True,True,False,curiosity,False,5,list,list_promise,False,False,False,summary,False,5,5,matter_of_fact
+https://www.youtube.com/shorts/YSAwI50XS00,40,Science / space,hit,yes,space_science,False,False,4,True,True,False,curiosity,True,4,explainer,question,False,True,True,call_to_action,True,6,3,matter_of_fact
+https://www.youtube.com/shorts/nlGYV0bmddI,40,Science / space,hit,yes,nature_disasters,False,True,4,True,True,False,curiosity,True,4,explainer,shock_fact,False,True,True,call_to_action,True,4,3,matter_of_fact
+https://www.youtube.com/shorts/H7e43lhxd4Y,40,Science / space,hit,yes,animals,False,False,4,False,True,False,awe,False,5,explainer,shock_fact,False,False,True,call_to_action,True,5,4,matter_of_fact
+https://www.youtube.com/shorts/ZyB1i6Y9_m4,40,Science / space,hit,yes,nature_disasters,False,False,4,False,True,True,curiosity,False,4,explainer,question,False,False,True,cliffhanger,True,5,4,matter_of_fact
+https://www.youtube.com/shorts/Y4dzIWxFqp8,40,Science / space,hit,yes,everyday_life,True,False,4,False,True,False,curiosity,False,4,explainer,question,False,False,True,call_to_action,True,6,4,matter_of_fact
+https://www.youtube.com/shorts/6Q2usdxSGwE,40,Science / space,flop,yes,technology_vehicles,False,False,3,False,True,False,curiosity,True,4,explainer,scene_or_pov,False,False,True,call_to_action,True,5,5,matter_of_fact
+https://www.youtube.com/shorts/sY4SaeDwM_Y,40,Science / space,flop,yes,technology_vehicles,False,False,3,False,True,False,curiosity,True,3,explainer,shock_fact,False,False,True,loop_back,False,5,4,matter_of_fact
+https://www.youtube.com/shorts/DmfVLp51M58,40,Science / space,flop,yes,space_science,False,False,4,True,True,True,awe,True,4,explainer,scene_or_pov,False,True,True,twist_or_punchline,False,6,4,dramatic
+https://www.youtube.com/shorts/Mx7peaQnoGw,40,Science / space,flop,yes,nature_disasters,True,False,5,False,True,True,curiosity,False,4,explainer,question,False,False,True,call_to_action,True,7,5,matter_of_fact
+https://www.youtube.com/shorts/nD-hGu_-raE,40,Science / space,flop,yes,animals,False,True,3,False,True,False,curiosity,False,3,explainer,scene_or_pov,True,False,True,call_to_action,True,6,4,matter_of_fact
+https://www.youtube.com/shorts/U7STALq3uig,41,POV / what if,hit,no,everyday_life,False,True,3,False,True,False,curiosity,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/zm70u0iWmOM,41,POV / what if,hit,no,historical_event,False,False,3,False,True,False,curiosity,True,3,pov_or_what_if,scene_or_pov,False,True,False,abrupt,False,2,3,calm
+https://www.youtube.com/shorts/jUlGZim-40Q,41,POV / what if,hit,no,historical_event,False,False,3,False,True,False,curiosity,True,4,,,,,,,,,,
+https://www.youtube.com/shorts/jPb0iyxL6_Q,41,POV / what if,hit,no,everyday_life,False,True,3,False,True,False,curiosity,True,4,,,,,,,,,,
+https://www.youtube.com/shorts/zhkdd-9Cmrc,41,POV / what if,hit,no,historical_event,False,False,3,False,True,False,curiosity,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/a3tS7J-o6_A,41,POV / what if,flop,no,everyday_life,False,True,3,False,True,False,sadness,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/z-RJ_u19878,41,POV / what if,flop,no,everyday_life,False,True,3,False,False,False,sadness,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/Ke8Atwd-POk,41,POV / what if,flop,no,everyday_life,False,True,3,False,False,False,curiosity,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/Vi0BPVCGT10,41,POV / what if,flop,no,everyday_life,False,False,3,False,False,False,awe,True,4,other,greeting_or_intro,True,False,False,abrupt,False,1,2,calm
+https://www.youtube.com/shorts/SH-yxiNuJA4,41,POV / what if,flop,no,everyday_life,False,True,3,False,False,False,curiosity,True,3,,,,,,,,,,
+https://www.youtube.com/shorts/oFZY-gnFSgs,42,POV / what if,hit,yes,games_fiction,False,False,2,False,True,True,awe,False,4,explainer,bold_claim,False,False,True,loop_back,False,5,4,dramatic
+https://www.youtube.com/shorts/_nTGFwHsMSo,42,POV / what if,hit,yes,games_fiction,False,False,2,True,True,True,curiosity,False,4,explainer,question,False,False,True,question_to_viewer,False,3,3,dramatic
+https://www.youtube.com/shorts/B0thApMoN_I,42,POV / what if,hit,yes,games_fiction,True,False,3,False,True,True,curiosity,False,3,explainer,question,False,False,True,abrupt,False,6,3,dramatic
+https://www.youtube.com/shorts/zf8v5jv2t6M,42,POV / what if,hit,yes,games_fiction,False,False,2,True,True,True,curiosity,False,4,explainer,question,False,False,True,twist_or_punchline,False,4,4,matter_of_fact
+https://www.youtube.com/shorts/5sMxrJfB2ns,42,POV / what if,hit,yes,games_fiction,False,False,2,False,True,True,curiosity,False,4,explainer,question,False,False,True,abrupt,False,4,5,dramatic
+https://www.youtube.com/shorts/FkFATO_TGwM,42,POV / what if,flop,yes,games_fiction,False,False,2,True,True,False,curiosity,False,3,pov_or_what_if,question,False,False,True,loop_back,False,6,4,dramatic
+https://www.youtube.com/shorts/c7mLn_VXljA,42,POV / what if,flop,yes,games_fiction,False,False,2,True,True,False,curiosity,False,4,explainer,question,False,False,True,abrupt,False,5,4,dramatic
+https://www.youtube.com/shorts/8uEEdmbmY8c,42,POV / what if,flop,yes,games_fiction,False,False,2,True,True,True,curiosity,False,3,pov_or_what_if,question,False,False,True,loop_back,False,6,4,dramatic
+https://www.youtube.com/shorts/zA3RC_jCKWw,42,POV / what if,flop,yes,games_fiction,False,False,2,False,True,True,curiosity,False,3,list,shock_fact,False,False,False,question_to_viewer,True,6,4,dramatic
+https://www.youtube.com/shorts/a1mBtSqe64U,42,POV / what if,flop,yes,games_fiction,False,False,2,False,True,True,curiosity,False,2,story,scene_or_pov,False,False,True,twist_or_punchline,False,4,4,dramatic
+https://www.youtube.com/shorts/orw4GanxmVE,43,POV / what if,hit,yes,war_military,False,False,3,False,True,False,curiosity,False,3,dialogue,other,False,False,True,cliffhanger,False,4,2,dramatic
+https://www.youtube.com/shorts/-fE6qXhSi0M,43,POV / what if,hit,no,war_military,False,False,3,False,True,False,awe,False,3,,,,,,,,,,
+https://www.youtube.com/shorts/3WC3jOKTZi8,43,POV / what if,hit,no,other,False,False,2,False,False,False,awe,False,2,,,,,,,,,,
+https://www.youtube.com/shorts/BeLIUX5UO-I,43,POV / what if,hit,yes,other,False,False,2,False,True,False,curiosity,True,1,dialogue,scene_or_pov,False,False,True,cliffhanger,False,3,3,dramatic
+https://www.youtube.com/shorts/Fb8ddI8FDVw,43,POV / what if,hit,yes,war_military,False,False,3,False,True,False,outrage,False,4,dialogue,bold_claim,False,False,True,twist_or_punchline,False,4,3,dramatic
+https://www.youtube.com/shorts/2qdfrfA8-7Q,43,POV / what if,flop,yes,war_military,False,False,3,False,True,False,curiosity,True,3,dialogue,bold_claim,False,True,True,cliffhanger,False,5,3,dramatic
+https://www.youtube.com/shorts/XzLdYAay_Fs,43,POV / what if,flop,yes,crime_danger,False,False,3,False,True,True,curiosity,False,4,dialogue,other,False,False,True,call_to_action,True,6,2,dramatic
+https://www.youtube.com/shorts/wHypw23jY1I,43,POV / what if,flop,yes,war_military,False,False,3,False,True,False,curiosity,False,3,dialogue,scene_or_pov,False,False,True,cliffhanger,False,4,2,dramatic
+https://www.youtube.com/shorts/MoNXNUJx49I,43,POV / what if,flop,yes,war_military,False,False,3,False,True,True,curiosity,True,3,dialogue,scene_or_pov,False,False,True,cliffhanger,False,3,3,dramatic
+https://www.youtube.com/shorts/EeagQBiKWw4,43,POV / what if,flop,yes,everyday_life,False,True,3,False,True,False,curiosity,False,3,dialogue,other,False,False,True,cliffhanger,False,5,3,dramatic
